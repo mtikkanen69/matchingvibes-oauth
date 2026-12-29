@@ -13,7 +13,7 @@
   "redirect_uris": [
     "io.github.mtikkanen69:/oauth-callback"
   ],
-  "scope": "atproto",
+  "scope": "atproto repo:app.bsky.feed.post?action=create",
   "token_endpoint_auth_method": "none",
   "dpop_bound_access_tokens": true
 }
