@@ -1,1 +1,19 @@
-
+{
+  "client_id": "https://mtikkanen69.github.io/matchingvibes-oauth/client-metadata.json",
+  "client_name": "MatchingVibes",
+  "client_uri": "https://mtikkanen69.github.io/matchingvibes-oauth/",
+  "application_type": "native",
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "redirect_uris": [
+    "io.github.mtikkanen69:/oauth-callback"
+  ],
+  "scope": "atproto",
+  "token_endpoint_auth_method": "none",
+  "dpop_bound_access_tokens": true
+}
